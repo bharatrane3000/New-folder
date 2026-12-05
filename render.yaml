@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: studypulse-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3002
+      - key: PYTHON_BIN
+        value: /opt/venv/bin/python

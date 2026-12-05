@@ -1,0 +1,34 @@
+{
+  "name": "studypulse-ai",
+  "version": "1.0.0",
+  "description": "StudyPulse AI — Smart Study Assistant for YouTube lectures, educational documents, and notes",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,magenta \"node backend/server.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node backend/server.js",
+    "test": "node --test backend/tests/*.test.js && python -m unittest discover -s backend/tests -p \"test_*.py\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jszip": "^3.10.2",
+    "lucide-react": "^0.511.0",
+    "mermaid": "^12.4.1",
+    "multer": "^2.0.1",
+    "pdfkit": "^0.21.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "unpdf": "^2.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
